@@ -28,3 +28,4 @@ test-vault/.obsidian/plugins/obsidian-image-layouts/*.json
 *.njsproj
 *.sln
 *.sw?
+.gstack/
